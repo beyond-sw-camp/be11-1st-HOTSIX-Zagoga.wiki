@@ -14,10 +14,12 @@
 
 6. foreign key 필드는 {참조되는 테이블}_id로 짓는다.
 
+---
+
 ## commit 컨벤션
 1. feat: 기능추가
 2. fix: 버그수정
-3. docs: readme수정
+3. doc: readme수정
 4. style: 코드 들여쓰기 등 스타일 변경
 5. chore: 코드 수정없이 설정을 변경
 
